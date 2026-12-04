@@ -1,9 +1,36 @@
-# KetoActive V3 — exploratory research
-Original PeerJ paired dataset from the supplied V2 archive, 1212 unique subject/time pairs after aggregation. Not clinical software. V3 is post-hoc development on the same cohort, not independent confirmation.
+# KetoActive
 
-## Run
-From this folder: `python -m pip install -r requirements.txt`, `python tests/test_core.py`, `python run.py --extended --output results_full`.
-`--quick` skips nested tuning; included results_quick is a real-data fixed-parameter LOSO run. Extended mode evaluates fixed acquisition windows of 10 and 20 observations and horizon-free streaming, with five perturbation scenarios and three seeds. Streaming budgets are maxima, not necessarily fully consumed; compare realized query counts. Fixed windows spend the budget exactly. Predictions precede current reference access. Delayed labels arrive two observations later; static coefficients only. Missingness uses last observation carried forward; drift is a simulated elapsed-time gain, assuming timestamps in seconds.
+**Information-Regularized Sparse Personalization and Budget-Constrained Active Reference Acquisition for Non-Invasive Ketosis Monitoring**
 
-## Methods
-Gaussian random-coefficient EM fitted on training subjects; intercept-only, full, and IRSP slope prior shrinkage via D P D, D=diag(1,sqrt(gate)). Gate is a continuous-valued regularization strength selected from a small grid by inner LOSO, not an online switching mechanism. Utility acquisition estimates integrated posterior variance reduction against a mixture of source feature moments and past target breath features; compare with original information policy, which normalizes by current variance instead of initial variance. Hence these two policies differ in both target moments and normalization. No new Bayesian theorem or clinical validity claimed. Seven matched policies, ridge and histogram gradient boosting zero-shot baselines, paired participant bootstrap and Holm-adjusted Wilcoxon comparisons. V2 code retained as reference, not used for current predictions except original parser from v1_reference.py. Dynamic updating deliberately omitted from V3 evaluation to avoid delayed-state ambiguity. Prior-paper matched baselines and external cohort verification remain pending. Full nested extended run not executed here. Statistical tests are exploratory, given repeated development on the same cohort.
+## Overview
+
+KetoActive investigates personalized blood beta-hydroxybutyrate (β-HB) estimation from breath acetone under limited invasive reference measurement budgets. The framework explores whether a small number of strategically selected blood ketone measurements can support individual model adaptation.
+
+## Methodology
+
+- **Hierarchical Population Modelling:** Learns a Gaussian random-coefficient model from source participants using expectation maximization.
+- **Information-Regularized Sparse Personalization (IRSP):** Attenuates the prior variance of the individual regression slope to limit unstable adaptation with sparse reference measurements.
+- **Utility-Based Active Reference Acquisition:** Evaluates candidate measurements using expected integrated predictive parameter-variance reduction.
+- **Sequential Posterior Updating:** Updates individual model parameters using acquired reference values while respecting the predefined measurement budget.
+
+## Dataset and Evaluation
+
+The framework uses 1,212 timestamp-aggregated breath acetone and blood β-HB observations from 19 participants. Retrospective nested leave-one-subject-out evaluation compares three personalization modes, seven acquisition policies and four positive measurement budgets. Robustness experiments investigate simulated measurement perturbations and alternate calibration settings.
+
+## Key Findings
+
+With five reference measurements acquired during the initial 20-reading window:
+
+| Method | Subject-macro MAE (mM) |
+|---|---:|
+| Unpersonalized hierarchical model | 0.287365 |
+| Intercept-only personalization (matched policy) | 0.248983 |
+| IRSP with utility acquisition | 0.245750 |
+
+IRSP with utility acquisition achieved a descriptive 14.48% reduction in subject-macro MAE relative to the unpersonalized model. Its improvement over matched intercept-only personalization was small and not statistically significant after multiple-comparison correction. The results do not establish superiority of the acquisition policy over all alternatives.
+
+## Research Scope
+
+The experiments investigate retrospective personalization rather than prospective clinical use. The large generated `results_full/predictions.csv` file is excluded from the main repository; retained summary results and experimental source code support interpretation and further reproduction.
+
+The experimental measurement budget is not a recommendation to omit medically indicated blood tests. This framework is intended for academic research, not medical diagnosis or replacement of blood ketone testing.

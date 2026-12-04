@@ -64,7 +64,6 @@ Non-Invasive-Ketosis-Monitoring/
 ├── KETOBREATH/
 ├── KetoConf/
 ├── KetoActive/
-├── Documentation/     # Optional reports and supporting material
 ├── .gitignore
 └── README.md
 ```
