@@ -1,0 +1,29 @@
+{
+  "project": "KetoConf v2",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "seaborn": "0.13.2"
+  },
+  "subjects": 19,
+  "observations": 1212,
+  "training_subjects": 8,
+  "calibration_subjects": 10,
+  "test_subjects": 1,
+  "split_seeds": [
+    420,
+    520,
+    620,
+    720,
+    820
+  ],
+  "nominal_coverage": 0.9,
+  "ketosis_threshold": 0.5,
+  "dataset_sha256": "16c91c0dba48bf5ef132f1b1861dc926e2614b7c0b75bb4dec2517826861911d",
+  "source_sha256": "4b3d58d89fb7923a67a3cbfcc57fb1a6617cd43da46bd8069905e26c7f3fd83f"
+}

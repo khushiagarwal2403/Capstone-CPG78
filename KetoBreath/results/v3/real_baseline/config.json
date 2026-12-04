@@ -1,0 +1,9 @@
+{
+  "n_samples": 1214,
+  "n_subjects": 19,
+  "window_len": 10,
+  "history_hours": 48.0,
+  "gap_hours": 24.0,
+  "nominal_coverage": 0.9,
+  "target": "blood beta-HB (mM)"
+}

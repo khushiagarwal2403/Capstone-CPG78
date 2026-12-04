@@ -1,0 +1,127 @@
+Subjects: 16
+Samples: 1,440
+Class counts (non-ketosis, ketosis): [720 720]
+Saved simulated data to:
+  /tmp/keto3data/breath_simulation.npz
+  /tmp/keto3data/breath_simulation.csv
+uaft_train
+4 subjects, 24 windows, class counts [12 12]
+hbki_train
+4 subjects, 24 windows, class counts [12 12]
+val
+4 subjects, 24 windows, class counts [12 12]
+test
+4 subjects, 24 windows, class counts [12 12]
+UAFT epoch 1: train=4.02606, val=5.49561
+Quality-aware UAFT extension saved /tmp/keto3train/quality_extension
+Full UAFT + HBKI R2= -0.10863992345942797 AUC= 0.4861111111111111
+All features, no selection R2= -0.10934461345766122 AUC= 0.4861111111111111
+No uncertainty features R2= -0.10894531828013276 AUC= 0.4861111111111111
+No context features R2= -0.013943053192994048 AUC= 0.5972222222222222
+Fixed weights R2= -0.021981132277276272 AUC= 0.5555555555555556
+MSE epoch 1: train=2.65299, val=4.92010
+MSE UAFT + HBKI R2= -0.10894525347463269 AUC= 0.4861111111111111
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+Finished. Results: /tmp/keto3train
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+                    r2  auc       ece coverage_90
+acetone_only  0.822202  1.0  0.076667    0.708333
+CGF           0.800753  1.0  0.110833    0.708333
+context        0.78642  1.0       0.2       0.625
+BQS           0.789247  1.0    0.1875    0.666667
+QMF           0.725311  1.0  0.119167       0.625
+Saved /tmp/keto3fusion
+1214 observations, 19 subjects
+                      r2     mae    rmse     ece  coverage  interval_width     nll    crps  interval_score
+pooled           0.59212 0.26332 0.40664 0.10689   0.92339         1.31568 0.57639 0.20493         2.05564
+uniform          0.55595 0.29595 0.42429 0.15157   0.97858         1.91915 0.55961 0.22378         2.15006
+similarity_only  0.57930 0.26475 0.41298 0.09283   0.94316         1.31421 0.35793 0.19596         1.78727
+uncertainty_only 0.51867 0.26967 0.44174 0.13946   0.94893         1.54546 0.40270 0.20768         1.93524
+ugtl             0.55168 0.25741 0.42633 0.10540   0.92257         1.24090 0.33805 0.19635         1.82898
+gate_only        0.55595 0.29595 0.42429 0.15157   0.97858         1.91915 0.55961 0.22378         2.15006
+ugtl_gate        0.55192 0.25729 0.42621 0.10540   0.92257         1.24047 0.33784 0.19629         1.82855
+Subjects: 16
+Samples: 1,440
+Class counts (non-ketosis, ketosis): [720 720]
+Saved simulated data to:
+  /tmp/keto3repeat/101/data/breath_simulation.npz
+  /tmp/keto3repeat/101/data/breath_simulation.csv
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+                    r2  auc       ece coverage_90
+acetone_only  0.935966  1.0  0.066667       0.875
+CGF           0.947367  1.0  0.141667    0.958333
+context        0.94161  1.0  0.145833         1.0
+BQS           0.944413  1.0     0.085         1.0
+QMF           0.954678  1.0  0.054167         1.0
+Saved /tmp/keto3repeat/101/fusion
+Subjects: 16
+Samples: 1,440
+Class counts (non-ketosis, ketosis): [720 720]
+Saved simulated data to:
+  /tmp/keto3repeat/102/data/breath_simulation.npz
+  /tmp/keto3repeat/102/data/breath_simulation.csv
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+4 subjects, 24 windows, class counts [12 12]
+                    r2       auc       ece coverage_90
+acetone_only  0.758503       1.0  0.171667         1.0
+CGF           0.446521  0.986111    0.1475         1.0
+context       0.625602       1.0  0.116667         1.0
+BQS           0.719928       1.0  0.189167         1.0
+QMF           0.725843       1.0     0.135         1.0
+Saved /tmp/keto3repeat/102/fusion
+ seed       method       r2      mae     rmse      ece  coverage_90       nll     crps  interval_width_90
+  101 acetone_only 0.935966 0.071316 0.089393 0.066667     0.875000 -0.992563 0.050106           0.317085
+  101          CGF 0.947367 0.058380 0.081045 0.141667     0.958333 -1.039109 0.045960           0.361368
+  101      context 0.941610 0.074301 0.085363 0.145833     1.000000 -0.746420 0.056439           0.549089
+  101          BQS 0.944413 0.070166 0.083289 0.085000     1.000000 -0.934420 0.050424           0.413205
+  101          QMF 0.954678 0.060818 0.075206 0.054167     1.000000 -1.137633 0.043288           0.304926
+  102 acetone_only 0.758503 0.119773 0.135847 0.171667     1.000000 -0.263058 0.089507           0.888233
+  102          CGF 0.446521 0.179346 0.205658 0.147500     1.000000  0.110933 0.134334           1.280784
+  102      context 0.625602 0.144408 0.169146 0.116667     1.000000 -0.180344 0.104293           0.910178
+  102          BQS 0.719928 0.125255 0.146295 0.189167     1.000000 -0.134423 0.100892           1.037590
+  102          QMF 0.725843 0.135821 0.144742 0.135000     1.000000 -0.490081 0.085136           0.563115
+Saved /tmp/keto3repeat
+                      r2       mae  ...      crps  interval_score
+synthetic_only -0.204663  0.385128  ...  0.321428        4.384801
+real_only       0.563196  0.275778  ...  0.213841        2.146661
+adapted         0.563380  0.275696  ...  0.213814        2.146330
+real_ugtl       0.379704  0.291365  ...  0.222481        2.190210
+transfer_ugtl   0.422912  0.284265  ...  0.216419        2.084523
+
+[5 rows x 9 columns]
+1214 observations, 19 subjects
+              r2     mae    rmse     ece  coverage  interval_width     nll    crps  interval_score
+fixed    0.59212 0.26332 0.40664 0.10689   0.92339         1.31568 0.57639 0.20493         2.05564
+adaptive 0.59195 0.26375 0.40672 0.10606   0.92339         1.31478 0.57811 0.20504         2.05769
+Coverage should be close to 0.9; higher alone is not better.
+
+Skipped real calibration: run novel_transfer_learning.py first
+Figures saved in /tmp/keto3train/figures
+No real-data SHAP or baseline robustness figures: those experiments are not saved by the current pipeline.

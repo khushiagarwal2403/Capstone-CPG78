@@ -1,0 +1,9 @@
+{
+  "n": 1212,
+  "subjects": 19,
+  "alpha": 0.1,
+  "threshold": 0.5,
+  "calibration_subjects": 10,
+  "training_subjects": 8,
+  "seed": 42
+}

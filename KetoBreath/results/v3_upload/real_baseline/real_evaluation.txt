@@ -1,0 +1,5 @@
+1214 observations, 19 subjects
+              r2     mae    rmse     ece  coverage  interval_width     nll    crps  interval_score
+fixed    0.59212 0.26332 0.40664 0.10689   0.92339         1.31568 0.57639 0.20493         2.05564
+adaptive 0.59195 0.26375 0.40672 0.10606   0.92339         1.31478 0.57811 0.20504         2.05769
+Coverage should be close to 0.9; higher alone is not better.

@@ -1,0 +1,11 @@
+1214 observations, 19 subjects
+                      r2     mae    rmse     ece  coverage  interval_width     nll    crps  interval_score
+pooled           0.59212 0.26332 0.40664 0.10689   0.92339         1.31568 0.57639 0.20493         2.05564
+uniform          0.55595 0.29595 0.42429 0.15157   0.97858         1.91915 0.55961 0.22378         2.15006
+similarity_only  0.57930 0.26475 0.41298 0.09283   0.94316         1.31421 0.35793 0.19596         1.78727
+uncertainty_only 0.51867 0.26967 0.44174 0.13946   0.94893         1.54546 0.40270 0.20768         1.93524
+ugtl             0.55168 0.25741 0.42633 0.10540   0.92257         1.24090 0.33805 0.19635         1.82898
+gate_only        0.55595 0.29595 0.42429 0.15157   0.97858         1.91915 0.55961 0.22378         2.15006
+ugtl_gate        0.55192 0.25729 0.42621 0.10540   0.92257         1.24047 0.33784 0.19629         1.82855
+
+Gaussian approximation; conditional bootstrap without refitting; exploratory fixed history settings; cross-subject only; gating uses coefficient uncertainty proxy, strength selected by nested subject-balanced MAE, no outer target labels. Synthetic transfer evaluated separately.

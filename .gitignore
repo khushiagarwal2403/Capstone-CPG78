@@ -1,0 +1,35 @@
+﻿# Large generated datasets
+**/breath_simulation.csv
+
+# Compressed archives
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
+*.log
+.pytest_cache/
+
+# IDE files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Sensitive configuration
+.env
+.env.*
